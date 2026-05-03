@@ -1,0 +1,37 @@
+Sistemas de Información Geográfica y Teledetección
+
+
+¿Qué son los SIG? 
+
+·         Un sistema de información geográfica (SIG) es un sistema que crea, administra, analiza y representa cartográficamente todo tipo de datos. Un SIG conecta datos a un mapa integrando datos de ubicación (dónde están las cosas) con todo tipo de información descriptiva (cómo son las cosas ahí). Esto sirve como base para la representación cartográfica y el análisis que se utiliza en la ciencia y en prácticamente todos los sectores. Un SIG ayuda a los usuarios a comprender los patrones, las relaciones y el contexto geográfico. Entre las ventajas se encuentran la mejora de la comunicación y la eficiencia, así como de la gestión y la toma de decisiones.
+
+Un poco de historia de los SIG
+Los inicios de los SIG
+·         El campo de los sistemas de información geográfica (GIS) se inició en los años sesenta, cuando surgieron los ordenadores y los primeros conceptos de geografía cuantitativa y computacional. Los primeros trabajos de SIG comenzaron investigaciones importantes de la comunidad académica. Más tarde, el National Center for Geographic Information and Analysis, dirigido por Michael Goodchild, formalizó la investigación sobre temas clave relacionados con la ciencia de información geográfica, como el análisis y la visualización espacial. Este trabajo impulsó una revolución cuantitativa en el mundo de la ciencia geográfica y sentó las bases para los SIG 
+
+
+
+El primer SIG
+·      La labor innovadora de Roger Tomlinson de iniciar, planear y desarrollar el Sistema Canadiense de Información Geográfica dio como resultado el primer SIG informatizado del mundo en 1963. El gobierno de Canadá encargó a Tomlinson la creación de un inventario manejable de sus recursos naturales. La intención era utilizar los ordenadores para unir los datos sobre los recursos naturales de todas las provincias. Tomlinson comenzó un sistema informático automatizado para almacenar y procesar grandes cantidades de datos, lo que llevó a Canadá a comenzar su programa nacional de administración del suelo. También dio nombre a los SIG.      
+
+
+
+Los SIG hoy en dia
+·          Los SIG ofrecen a la gente un modo de crear sus propias capas de mapas digitales para ayudar a resolver problemas reales. También han evolucionado hasta convertirse en un medio para intercambiar datos y colaborar, lo que ha alentado una visión que se está convirtiendo rápidamente en realidad: una base de datos de SIG continua, coincidente e interoperable del mundo, sobre prácticamente todos los temas. Hoy en día, cientos de miles de organizaciones comparten su trabajo y crean miles de millones de mapas cada día para contar historias y revelar patrones, tendencias y relaciones, sobre todo.
+
+¿Sabías que la Universidad Pacifico cuenta con una especialización en sistemas de información geográfica?
+·          Esta dirigido a profesionales o graduados del área de la gestión y planificación urbana y rural interesados ​​en los fundamentos y las aplicaciones de los Sistemas de Información Geográfica y Teledetección. Ingenieros Civiles, Arquitectos, Ingenieros geomáticos, Ingenieros ambientales, Ingenieros agrónomos, Ecólogos, Licenciados topógrafos, Profesionales en el área de gestión y administración de tierras, Profesionales del área de Salud, Geógrafos, Geólogos, entre otros. Los aspirantes deben poseer una Licenciatura o Titulo en Ingeniería, en Tecnología o en disciplinas relacionadas con el área de SIG o teledetección.
+
+·         Este posgrado contempla 616 horas que serán presenciales ya distancia; estarán distribuidos en clases teóricas y prácticas. Los Sistemas de Información Geográfica (SIG) y la Teledetección constituyen disciplinas en expansión, debido a la enorme potencialidad que ofrecen las técnicas de análisis espacial en temáticas y en un ámbito muy diverso, desde los relacionados con el medio ambiente y los naturales, al estudio de cambios sociodemográficos y las dinámicas urbanas, la arqueología y el patrimonio cultural, el cambio global, la gestión forestal o la planificación territorial, entre otros. Este programa está enfocado en dar a conocer y manejar los conceptos relacionados con los SIG, la Teledetección y sus aplicaciones.Se estudiarán los aspectos más relevantes: los tipos de datos y su estructuración,
+
+
+·          Las clases son en formato Semipresencial, contiene 12 módulos temáticos que permiten al estudiante, a lo largo de los 12 meses de duración, formarse de manera integral en el uso y aplicación de los Sistemas de Información Geográfica. Este plan de estudios combina módulos teórico-prácticos.
+
+Esta especialización se realiza con la cooperación UNIGIS
+
+
+·        UNIGIS es una red mundial de universidades que ofrece educación de posgrado en la modalidad virtual ya distancia en el campo de la Geo información y los Sistema de Información Geográfica (SIG). UNIGIS América Latina cuenta con docentes e investigadores altamente calificados, con títulos internacionales en Ciencias de la Geo Información, Teledetección y disciplinas como Geodesia, Geografía, Ecología, Planificación Urbana y Regional. La Especialización en Sistemas de Información Geográfica y Teledetección de la Universidad de Pacifico, otorga a sus egresados ​​la posibilidad de aplicar a la Maestría MSc de la Universidad de Salzburgo, Austria
+
+
+Esta especialización se realiza con la cooperación UNIGIS
+UNIGIS es una red mundial de universidades que ofrece educación de posgrado en la modalidad virtual y a distancia en el campo de la Geo información y los Sistema de Información Geográfica (SIG). UNIGIS América Latina cuenta con docentes e investigadores altamente calificados, con títulos internacionales en Ciencias de la Geo Información, Teledetección y disciplinas como Geodesia, Geografía, Ecología, Planificación Urbana y Regional. La Especialización en Sistemas de Información Geográfica y Teledetección de la Universidad de Pacifico, otorga a sus egresados la posibilidad de aplicar a la Maestría MSc de la Universidad de Salzburgo, Austria.
